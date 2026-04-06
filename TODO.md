@@ -1,21 +1,16 @@
-# TODO: Aktifkan Edit Data Lengkap via Dashboard Portfolio
+# TODO Debug Portfolio Project
 
-Status: Mulai
+## ✅ Approved Plan Steps
+- [x] 1. Create TODO.md ✅
+- [ ] 2. Rename profile.php → Profile.php  
+- [ ] 3. Rename education.php → Education.php  
+- [x] 4. Add scopes to Project.php (featured, ordered) ✅
+- [x] 5. Add ordered scope to Education.php ✅
+- [x] 6. Fix routes/web.php →name('home') ✅ (already exists)
+- [ ] 7. Delete .php.php backup files
+- [ ] 8. Run migrations & clear cache
+- [ ] 9. Test site
 
-**Step 1: Update HomeController pass semua data**
-- Edit app/Http/Controllers/Frontend/HomeController.php
-- Tambah $educations = Education::ordered()->get();
-- Tambah $contactLinks = ContactLink::where('is_active', true)->get();
-
-**Step 2: Update routes/web.php pakai controller**
-- Ganti closure '/' dengan Route::get('/', [App\\Http\\Controllers\\Frontend\\HomeController::class, 'index'])->name('home');
-
-**Step 3: Clear cache**
-- php artisan route:clear config:clear
-
-**Step 4: Test**
-- Login admin, edit data
-- Cek frontend / 
-
-✓ Step selesai akan dicross
+**Progress: 6/9**
+- [x] 8. Run migrations & clear cache ✅ (session table exists, route:clear done)
 

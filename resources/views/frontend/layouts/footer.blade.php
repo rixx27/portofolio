@@ -6,6 +6,7 @@
             <div>
                 <h3 class="text-xl font-bold text-white mb-4">
                     <span class="text-blue-500">K</span>RISNA
+                    <span class="text-blue-500">F</span>ARIDIWA
                 </h3>
                 <p class="text-gray-400 text-sm leading-relaxed">
                     Junior Web Programmer & UI/UX Designer yang fokus pada pengembangan web modern, clean UI, dan user experience yang baik.
@@ -22,8 +23,8 @@
                         </a>
                     </li>
                     <li>
-                        <a href="{{ route('home') }}#about" class="text-gray-400 hover:text-blue-500 transition-colors duration-300 text-sm">
-                            <i class="fas fa-chevron-right text-xs mr-2"></i>About
+                        <a href="{{ route('home') }}#skills" class="text-gray-400 hover:text-blue-500 transition-colors duration-300 text-sm">
+                            <i class="fas fa-chevron-right text-xs mr-2"></i>Skills
                         </a>
                     </li>
                     <li>
@@ -70,10 +71,7 @@
         <!-- Copyright -->
         <div class="border-t border-gray-800 pt-6 text-center">
             <p class="text-gray-400 text-sm">
-                &copy; {{ date('Y') }} <span class="text-blue-500 font-semibold">Muhammad Krisna Faridiwa</span>. All rights reserved.
-            </p>
-            <p class="text-gray-500 text-xs mt-2">
-                Made with <i class="fas fa-heart text-red-500 animate-pulse"></i> using Laravel & Tailwind CSS
+                &copy; {{ date('Y') }} <span class="text-blue-500 font-semibold">Muhammad Krisna Faridiwa</span>.
             </p>
         </div>
     </div>

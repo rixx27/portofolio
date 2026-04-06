@@ -38,5 +38,10 @@ class Education extends Model
             'S3' => 'Doktor (S3)'
         ];
     }
+
+    public function scopeOrdered($query)
+    {
+        return $query->orderBy('order', 'desc');
+    }
 }
 

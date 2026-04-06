@@ -30,4 +30,14 @@ class Project extends Model
     {
         return $this->image ? asset('storage/' . $this->image) : asset('images/default-project.png');
     }
+
+    public function scopeFeatured($query)
+    {
+        return $query->where('is_featured', true);
+    }
+
+    public function scopeOrdered($query)
+    {
+        return $query->orderBy('order');
+    }
 }

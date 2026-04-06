@@ -88,7 +88,7 @@
             <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
                 <div data-aos="fade-up">
                     @if($profile)
-                        <h2 class="text-gray-400 text-lg md:text-xl mb-4">Hi There! 👋 I'm</h2>
+                        <h2 class="text-gray-400 text-lg md:text-xl mb-4">Hi Guys! 👋 I'm</h2>
                         <h1 class="text-5xl md:text-7xl font-bold mb-6">
                             <span class="text-white typing-text">{{ $profile->name }}</span>
                         </h1>
@@ -120,28 +120,6 @@
                 </div>
             </div>
         </section>
-        
-        <!-- About Section -->
-        @if($about)
-        <section id="about" class="py-20 bg-[#0A0A0A]">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="text-center mb-16" data-aos="fade-up">
-                    <h2 class="text-4xl md:text-5xl font-bold mb-4">
-                        About <span class="text-blue-500">Me</span>
-                    </h2>
-                    <p class="text-gray-400 text-lg max-w-2xl mx-auto">
-                        {{ $about->description }}
-                    </p>
-                </div>
-
-                @if($about->photo)
-                <div class="flex justify-center">
-                    <img src="{{ $about->photo_url }}" alt="About Me" class="rounded-lg shadow-lg w-1/2">
-                </div>
-                @endif
-            </div>
-        </section>
-        @endif
         
         <!-- Skills Section -->
         @if($skills->count() > 0)
