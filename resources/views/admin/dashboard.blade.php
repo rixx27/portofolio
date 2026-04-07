@@ -54,7 +54,7 @@
                     <h3 class="text-3xl font-bold text-gray-800 mt-2">{{ $stats['total_education'] }}</h3>
                 </div>
                 <div class="bg-purple-100 p-4 rounded-full">
-                    <i class="fas fa-graduation-cap text-purple-500 text-2xl"></i>
+                    <i class="fa-solid fa-school text-purple-500 text-2xl"></i>
                 </div>
             </div>
             <a href="{{ route('admin.educations.index') }}" class="text-purple-600 hover:text-purple-800 text-sm mt-4 inline-flex items-center">
@@ -66,7 +66,7 @@
         <div class="bg-white rounded-lg shadow-md p-6 border-l-4 border-orange-500 hover:shadow-lg transition-shadow duration-300">
             <div class="flex items-center justify-between">
                 <div>
-                    <p class="text-gray-500 text-sm font-medium">Kontak Link</p>
+                    <p class="text-gray-500 text-sm font-medium">Contact Link</p>
                     <h3 class="text-3xl font-bold text-gray-800 mt-2">{{ $stats['total_contact_links'] }}</h3>
                 </div>
                 <div class="bg-orange-100 p-4 rounded-full">

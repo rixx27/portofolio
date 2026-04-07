@@ -20,7 +20,7 @@ class HomeController extends Controller
         $skills = Skill::orderBy('order')->get();
         $educations = Education::ordered()->get();
         $contactLinks = ContactLink::where('is_active', true)->get();
-        $about = About::first(); // Fetch About data
+// $about = About::first(); // Removed per user request
         
         return view('frontend.layouts.home', compact('profile', 'projects', 'skills', 'educations', 'contactLinks', 'about'));
     }

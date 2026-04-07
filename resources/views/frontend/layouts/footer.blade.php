@@ -5,11 +5,11 @@
             <!-- About Section -->
             <div>
                 <h3 class="text-xl font-bold text-white mb-4">
-                    <span class="text-blue-500">K</span>RISNA
-                    <span class="text-blue-500">F</span>ARIDIWA
+                    <span class="text-blue-500">F</span>rdw
+                    <span class="text-blue-500">D</span>esign
                 </h3>
                 <p class="text-gray-400 text-sm leading-relaxed">
-                    Junior Web Programmer & UI/UX Designer yang fokus pada pengembangan web modern, clean UI, dan user experience yang baik.
+                   Saya terus mengembangkan diri untuk menghasilkan karya yang berkualitas dan relevan dengan kebutuhan industri digital.
                 </p>
             </div>
             

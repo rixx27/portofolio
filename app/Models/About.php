@@ -9,14 +9,10 @@ class About extends Model
 {
     use HasFactory;
 
+    protected $table = 'abouts';
+
     protected $fillable = [
         'name',
         'description',
-        'photo'
     ];
-
-    public function getPhotoUrlAttribute()
-    {
-        return $this->photo ? asset('storage/' . $this->photo) : asset('images/default-avatar.png');
-    }
 }

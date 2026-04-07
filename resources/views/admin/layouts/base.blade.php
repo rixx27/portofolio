@@ -68,7 +68,7 @@
                 <a href="{{ route('admin.profile.index') }}" 
                    class="flex items-center px-4 py-3 rounded-lg {{ request()->routeIs('admin.profile.*') ? 'bg-blue-600 text-white' : 'text-gray-300 hover:bg-gray-700 hover:text-white' }} transition-colors duration-200">
                     <i class="fas fa-user mr-3 w-5"></i>
-                    <span>Profil / About</span>
+                    <span>About</span>
                 </a>
                 
                 <a href="{{ route('admin.projects.index') }}" 
@@ -85,13 +85,13 @@
                 
                 <a href="{{ route('admin.educations.index') }}" 
                    class="flex items-center px-4 py-3 rounded-lg {{ request()->routeIs('admin.educations.*') ? 'bg-blue-600 text-white' : 'text-gray-300 hover:bg-gray-700 hover:text-white' }} transition-colors duration-200">
-                    <i class="fas fa-graduation-cap mr-3 w-5"></i>
+                  <i class="fa-solid fa-school mr-3 w-5"></i>
                     <span>Pendidikan</span>
                 </a>
                 
                 <a href="{{ route('admin.contacts.index') }}" 
                    class="flex items-center px-4 py-3 rounded-lg {{ request()->routeIs('admin.contacts.*') ? 'bg-blue-600 text-white' : 'text-gray-300 hover:bg-gray-700 hover:text-white' }} transition-colors duration-200">
-                    <i class="fas fa-link mr-3 w-5"></i>
+                    <i class="fa-solid fa-link mr-3 w-5"></i>
                     <span>Kontak Link</span>
                 </a>
             </nav>
@@ -161,3 +161,4 @@
     @stack('scripts')
 </body>
 </html>
+

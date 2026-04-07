@@ -46,19 +46,6 @@
         ::-webkit-scrollbar-thumb:hover {
             background: #2563EB;
         }
-        
-        /* Typing Effect */
-        .typing-text {
-            border-right: 3px solid #3B82F6;
-            white-space: nowrap;
-            overflow: hidden;
-            animation: blink-caret 0.75s step-end infinite;
-        }
-        
-        @keyframes blink-caret {
-            from, to { border-color: transparent }
-            50% { border-color: #3B82F6; }
-        }
 
         .line-clamp-2 {
             display: -webkit-box;
@@ -90,7 +77,7 @@
                     @if($profile)
                         <h2 class="text-gray-400 text-lg md:text-xl mb-4">Hi Guys! 👋 I'm</h2>
                         <h1 class="text-5xl md:text-7xl font-bold mb-6">
-                            <span class="text-white typing-text">{{ $profile->name }}</span>
+                            <span class="text-white">{{ $profile->name }}</span>
                         </h1>
                         <p class="text-2xl md:text-3xl text-blue-500 font-semibold mb-8">
                             {{ $profile->role }}
@@ -148,18 +135,12 @@
                             
                             @foreach($categorySkills as $skill)
                             <div class="mb-6">
-                                <div class="flex justify-between mb-2 items-center">
-                                    <div class="flex items-center gap-2">
+                                <div class="flex items-center gap-2 mb-2">
                                         @if($skill->icon)
                                             <i class="{{ $skill->icon }} text-blue-500"></i>
                                         @endif
                                         <span class="text-white font-semibold">{{ $skill->name }}</span>
                                     </div>
-                                    <span class="text-gray-400">{{ $skill->percentage }}%</span>
-                                </div>
-                                <div class="w-full bg-gray-800 rounded-full h-3 overflow-hidden">
-                                    <div class="bg-gradient-to-r from-blue-500 to-blue-600 h-full rounded-full" style="width: {{ $skill->percentage }}%"></div>
-                                </div>
                             </div>
                             @endforeach
                         </div>
@@ -337,3 +318,4 @@
     
 </body>
 </html>
+

@@ -50,22 +50,6 @@
                 @enderror
             </div>
 
-            <!-- Percentage -->
-            <div>
-                <label for="percentage" class="block text-sm font-medium text-gray-700 mb-2">
-                    <i class="fas fa-chart-pie mr-2"></i>Persentase Keahlian
-                </label>
-                <div class="flex items-center space-x-4">
-                    <input type="range" id="percentage" name="percentage" min="0" max="100" value="{{ old('percentage', 50) }}"
-                        class="flex-1 h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer"
-                        oninput="document.getElementById('percentageValue').textContent = this.value + '%'">
-                    <span id="percentageValue" class="text-lg font-semibold text-blue-600 w-12">{{ old('percentage', 50) }}%</span>
-                </div>
-                @error('percentage')
-                    <p class="text-red-500 text-sm mt-1">{{ $message }}</p>
-                @enderror
-            </div>
-
             <!-- Icon -->
             <div>
                 <label for="icon" class="block text-sm font-medium text-gray-700 mb-2">
